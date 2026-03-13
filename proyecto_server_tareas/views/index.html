@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gestor de tareas</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="contenedor">
+
+<h1>Gestor de tareas</h1>
+<input type="text" id="tarea" placeholder="Escribe una tarea">
+<button onclick="agregar()">Agregar tarea</button>
+<h2>Tareas pendientes</h2>
+<ul id="listaTareas"></ul>
+<button onclick="eliminar()">Eliminar</button>
+<button onclick="realizar()">Marcar realizadas</button>
+<h2>Tareas realizadas</h2>
+<ul id="listaRealizadas"></ul>
+<button onclick="eliminarRealizadas()">Eliminar realizadas</button>
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
